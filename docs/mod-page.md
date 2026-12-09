@@ -1,8 +1,10 @@
+[![PSW · Pioneer Streetwear](https://raw.githubusercontent.com/DerDoesewicht/PioneerStreetwear/main/docs/images/PioneerStreetwear-Modlogo-128.png)](https://github.com/DerDoesewicht/PioneerStreetwear/blob/main/docs/images/PioneerStreetwear-Modlogo-512.png)
+
 ## Give your Hazmat Suit a wardrobe
 
 Pull a hood over your helmet, pair it with baggy cargos, and keep building. Pioneer Streetwear gives your Satisfactory pioneer a choice of tops and trousers while you wear the Hazmat Suit. Look down in first person to see your outfit, or use photo mode for the full silhouette.
 
-![Charcoal PSW hoodie with orange trim and sand cargo trousers](https://raw.githubusercontent.com/DerDoesewicht/PioneerStreetwear/main/docs/images/hoodie-sand-cargos.png)
+[![Charcoal PSW hoodie with orange trim and sand cargo trousers](https://raw.githubusercontent.com/DerDoesewicht/PioneerStreetwear/main/docs/images/hoodie-sand-cargos.png)](https://github.com/DerDoesewicht/PioneerStreetwear/blob/main/docs/images/hoodie-sand-cargos.png)
 
 **Open the wardrobe with Ctrl + J.** Choose a top and trousers, set their colours independently, then select **Wear outfit**. Your choice is saved for the next session. **Cancel** or **Esc** discards the preview.
 
@@ -14,7 +16,7 @@ Pull a hood over your helmet, pair it with baggy cargos, and keep building. Pion
 
 Kapuze über den Helm, Cargo-Taschen an den Beinen und das orange PSW-Logo auf der Brust. Du kannst denselben Hoodie mit sandfarbenen oder schneeweißen Baggies tragen. So sieht der Wechsel im Spiel aus.
 
-![Pioneer mit dunklem Hoodie, schneeweißen Cargo-Baggies und Hoverpack über der Fabrik](https://raw.githubusercontent.com/DerDoesewicht/PioneerStreetwear/main/docs/images/hoodie-snow-white-cargos.png)
+[![Pioneer mit dunklem Hoodie, schneeweißen Cargo-Baggies und Hoverpack über der Fabrik](https://raw.githubusercontent.com/DerDoesewicht/PioneerStreetwear/main/docs/images/hoodie-snow-white-cargos.png)](https://github.com/DerDoesewicht/PioneerStreetwear/blob/main/docs/images/hoodie-snow-white-cargos.png)
 
 **Lege den Strahlenschutzanzug an und drücke Strg + J.** Wähle Hoodie, Rundhalspullover oder Trainingsjacke. Kombiniere das Oberteil mit Cargo-Baggies, Arbeitshose oder Jogginghose. Mit **Anziehen** speicherst du deine Auswahl. **Esc** schließt die Vorschau und behält dein bisheriges Outfit.
 
