@@ -1,6 +1,6 @@
 # Pioneer Streetwear
 
-**Wardrobe / Garderobe · 0.8.1**
+**Wardrobe / Garderobe · 1.1.1**
 
 Wear a dark denim jacket with snow-white cargo trousers, then open the wardrobe to swap the jacket for a hoodie while keeping the same trousers. Pioneer Streetwear adds a cosmetic clothing slot to your pioneer’s inventory at **Tier 1**. You can wear your outfit alongside a jetpack, hover pack or Hazmat Suit. Radiation protection still comes from the Hazmat Suit.
 
